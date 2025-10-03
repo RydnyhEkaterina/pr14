@@ -1,5 +1,7 @@
 body p{
-    color: crimson;
+    color: rgb(0, 51, 255);
+    text-align: center;
+    font-size: 52px;
 }
 body h1{
 background-color: darksalmon;
